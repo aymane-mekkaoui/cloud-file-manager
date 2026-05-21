@@ -1,0 +1,201 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f5f7fb;
+  color: #172033;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 56px 18px;
+}
+
+.hero {
+  text-align: center;
+  max-width: 760px;
+  margin-bottom: 28px;
+}
+
+.eyebrow {
+  color: #3f6df6;
+  font-weight: 800;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  font-size: 13px;
+}
+
+h1 {
+  font-size: clamp(38px, 7vw, 68px);
+  margin: 8px 0;
+  letter-spacing: -0.06em;
+}
+
+.subtitle {
+  color: #60708c;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.card {
+  width: min(760px, 100%);
+  background: white;
+  border-radius: 28px;
+  padding: 24px;
+  box-shadow: 0 24px 70px rgba(33, 54, 97, 0.12);
+  border: 1px solid rgba(126, 146, 180, 0.18);
+}
+
+.dropzone {
+  border: 2px dashed #b8c5dd;
+  border-radius: 22px;
+  padding: 44px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  cursor: pointer;
+  transition: 180ms ease;
+  background: #fbfcff;
+}
+
+.dropzone.dragging,
+.dropzone:hover {
+  border-color: #3f6df6;
+  background: #f3f6ff;
+  transform: translateY(-2px);
+}
+
+.dropzone h2 {
+  margin: 16px 0 6px;
+  font-size: 26px;
+}
+
+.dropzone p {
+  margin: 0;
+  color: #60708c;
+}
+
+.dropzone span {
+  margin-top: 14px;
+  color: #8794aa;
+  font-size: 14px;
+}
+
+.fileRow {
+  margin-top: 18px;
+  padding: 16px;
+  border-radius: 18px;
+  background: #f7f9fd;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+}
+
+.fileRow p {
+  margin: 4px 0 0;
+  color: #60708c;
+}
+
+button {
+  border: 0;
+  cursor: pointer;
+  font-weight: 800;
+}
+
+.primary {
+  width: 100%;
+  margin-top: 18px;
+  border-radius: 18px;
+  padding: 16px 20px;
+  background: #172033;
+  color: white;
+  font-size: 16px;
+}
+
+.primary:disabled {
+  background: #aab4c5;
+  cursor: not-allowed;
+}
+
+.ghost {
+  background: white;
+  border-radius: 14px;
+  padding: 10px 14px;
+  color: #60708c;
+}
+
+.progressWrap {
+  margin-top: 18px;
+}
+
+.progressHeader {
+  display: flex;
+  justify-content: space-between;
+  color: #60708c;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.progressHeader span:first-child {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.progressBar {
+  height: 12px;
+  border-radius: 999px;
+  background: #e6ebf4;
+  overflow: hidden;
+}
+
+.progressBar div {
+  height: 100%;
+  background: #3f6df6;
+  transition: width 180ms ease;
+}
+
+.alert {
+  margin-top: 18px;
+  padding: 14px 16px;
+  border-radius: 18px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  line-height: 1.4;
+}
+
+.alert p {
+  margin: 4px 0;
+}
+
+.alert a {
+  color: inherit;
+  font-weight: 800;
+}
+
+.error {
+  color: #a82828;
+  background: #fff0f0;
+}
+
+.success {
+  color: #197044;
+  background: #effcf5;
+}
